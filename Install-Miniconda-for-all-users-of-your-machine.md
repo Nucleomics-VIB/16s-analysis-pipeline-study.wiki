@@ -3,7 +3,7 @@ This is not right if you mean to share the tools with others users, we therefore
 
 Note that you could also install it in a docker container and thereby avoid multiuser issues; this will be done later.
 
-## download
+### method
 
 * Get the correct miniconda installer shell script from https://docs.conda.io/en/latest/miniconda.html (documentation is also present on that site)
 

@@ -405,6 +405,7 @@ We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* po
 
 The *dadasnake* **snakemake workflow** <sup name="a6">[6](#dadasnake2020)</sup> is based on DADA2 with addition of QC and annotation steps and performs additional tasks like computing of a tree and classification using several optional tools (dada2, mothur, decipher, blast). We did not perform all possible analyses with the pipeline in order to obtain data comparable with the other tools.
 
+![dadasnake](https://raw.githubusercontent.com/a-h-b/dadasnake/master/documentation/steps.png)
 
 *[[back-to-top](#top)]*  
 

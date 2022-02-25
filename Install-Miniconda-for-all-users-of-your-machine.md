@@ -37,4 +37,8 @@ an example code block is shown here but use the code produced by your own instal
 ```
 
 * open a new terminal
-* update the base environment with the command 
+* update the base environment with the command `conda update -n base -c defaults conda`
+# add a few channels with `conda config --add channels conda-forge r bioconda`
+* add a few packages to your base env with `conda install pip mamba`
+
+Note: Your base env should now be operational, do not add too many additional packages to it as you may create version bottlenecks, prefer instead creating new environments for each application or pipeline

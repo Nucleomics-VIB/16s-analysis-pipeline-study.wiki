@@ -419,6 +419,7 @@ Similarly to dadasnake, the *Lotus2 tool* <sup name="a7">[7](#lotus22021)</sup> 
 
 The *Nextflow workflow* Ampliseq <sup name="a8">[8](#Ampliseq)</sup> is only cited here for completeness and will be evaluated at a later point as it uses QIIME2 which is broadly used for Illumina data and not yet validated for long-read analysis (although it should be applicable too).
 
+![Ampliseq](https://raw.githubusercontent.com/nf-core/ampliseq/master/docs/images/ampliseq_workflow.png)
 
 *[[back-to-top](#top)]*  
 

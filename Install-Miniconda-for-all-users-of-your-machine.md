@@ -19,9 +19,7 @@ Note that you could also install it in a docker container and thereby avoid mult
 
  an example code block is shown here but use the code produced by your own installer:
 
-* 
-
-  ```
+```
   # >>> conda initialize >>>
   # !! Contents within this block are managed by 'conda init' !!
   __conda_setup="$('/opt/biotools/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
@@ -36,7 +34,7 @@ Note that you could also install it in a docker container and thereby avoid mult
   fi
   unset __conda_setup
   # <<< conda initialize <<<
-  ```
+```
 
 * open a new terminal
 

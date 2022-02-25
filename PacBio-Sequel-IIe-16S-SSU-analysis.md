@@ -412,6 +412,7 @@ The *dadasnake* **snakemake workflow** <sup name="a6">[6](#dadasnake2020)</sup> 
 
 Similarly to dadasnake, the *Lotus2 tool* <sup name="a7">[7](#lotus22021)</sup> is based on DADA2 for the core analysis but adds extra steps to better classify the data. It can be run on a cluster or on a server (done here) and can scale to a large number of sample (>10'000 reported by the authors).
 
+![Lotus2](http://lotus2.earlham.ac.uk/images/workflow.jpg)
 
 *[[back-to-top](#top)]*  
 
@@ -439,7 +440,7 @@ The *Nextflow workflow* Ampliseq <sup name="a8">[8](#Ampliseq)</sup> is only cit
 <a name="dada22016">4</a>: Callahan et al, 2016 ([doi](https://doi.org/10.1038/nmeth.3869)) [↩](#a4)<br>
 <a name="dada2tut">5</a>: DADA2 v1.16 github.io tutorial ([link](https://benjjneb.github.io/dada2/tutorial.html)) [↩](#a5)<br>
 <a name="dadasnake2020">6</a>: Weißbecker et al, 2020 ([doi](https://doi.org/10.1093/gigascience/giaa135)) [↩](#a6)<br>
-<a name="lotus22021">7</a>: Özkurt et al, 2021 ([doi](https://doi.org/10.1101/2021.12.24.474111)) [↩](#a7)<br>
+<a name="lotus22021">7</a>: Özkurt et al, 2021 ([doi](https://doi.org/10.1101/2021.12.24.474111), [link](http://lotus2.earlham.ac.uk/index.php)) [↩](#a7)<br>
 <a name="Ampliseq">8</a>: Straub et al, 2020 ([doi](https://doi.org/10.3389/fmicb.2020.550420), [link](https://nf-co.re/ampliseq)) [↩](#a8)<br>
  
 *[[back-to-top](#top)]*

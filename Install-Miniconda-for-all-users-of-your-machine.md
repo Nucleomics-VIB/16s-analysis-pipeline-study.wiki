@@ -9,4 +9,4 @@ Note that you could also install it in a docker container and thereby avoid mult
 
 * run the installer with the following command:
 
-  bash ./Miniconda3-latest-Linux-x86_64.sh -f -p /opt/miniconda3
+  `bash ./Miniconda3-latest-Linux-x86_64.sh -f -p /opt/miniconda3`

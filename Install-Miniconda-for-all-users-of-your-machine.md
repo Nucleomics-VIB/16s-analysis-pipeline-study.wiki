@@ -7,9 +7,9 @@ Note that you could also install it in a docker container and thereby avoid mult
 
 * Get the correct miniconda installer shell script from https://docs.conda.io/en/latest/miniconda.html (documentation is also present on that site)
 
-* run the installer with the following command:
+* run the installer with the following command (you need be sudoer!):
 
-  `bash ./Miniconda3-latest-Linux-x86_64.sh -f -p /opt/miniconda3`
+  `sudo bash ./Miniconda3-latest-Linux-x86_64.sh -f -p /opt/miniconda3`
 
 * change ownership of the /opt/miniconda3 path recursively to be writable by all users of your machine (in order to later edit it as yourself)
 

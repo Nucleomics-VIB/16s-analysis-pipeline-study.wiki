@@ -26,7 +26,7 @@
 
 ## Aim
 
-This page explores different tools for the analysis of 16S amplicon sequencing data obtained on the Sequel-IIE
+This page explores different tools for the analysis of 16S amplicon sequencing data obtained on with conventional Illumina paired-reads or Sequel-IIE HiFi reads.
 
 Several parameters are explored including:
 

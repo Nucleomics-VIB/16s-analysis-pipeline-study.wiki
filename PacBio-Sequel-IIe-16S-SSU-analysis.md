@@ -391,6 +391,8 @@ Several published tools were selected based on their use with PacBio long read a
 
 The tools selected here all use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a3">[3](#silvadb)</sup> was chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
 
+**Note:** A OTU is often associated with s single organism, this is not necessarily true for an ASV which could correspond to a specific 16S copy of a given organism, provided most bactaria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name ASV). For this reason, summing up the ASV copies will not give the count of individual organism but instead create counts larger than the truth.
+
 ### DADA2
 
 The **DADA2** Bioconductor package (v1.22) is an improved version of the original DADA package and was published by *Callahan et al in 2016* <sup name="a4">[4](#dada22016)</sup>.

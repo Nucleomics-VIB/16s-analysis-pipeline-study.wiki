@@ -40,7 +40,7 @@ an example code block is shown here but use the code produced by your own instal
 
 * update the base environment with the command `conda update -n base -c defaults conda`
 
-# add a few channels with `conda config --add channels conda-forge r bioconda`
+* add a few important channels with `conda config --add channels conda-forge r bioconda`
 
 * add a few packages to your base env with `conda install pip mamba`
 

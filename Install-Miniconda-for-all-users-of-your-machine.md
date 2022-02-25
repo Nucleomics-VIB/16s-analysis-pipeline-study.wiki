@@ -10,3 +10,28 @@ Note that you could also install it in a docker container and thereby avoid mult
 * run the installer with the following command:
 
   `bash ./Miniconda3-latest-Linux-x86_64.sh -f -p /opt/miniconda3`
+
+* change ownership of the /opt/miniconda3 path recursively to be writable by all users of your machine (in order to later edit it as yourself)
+
+* add the final configuration code block produced bny the installer to a system-wide profile file inorder for all users to initiate conda in each new terminal session
+
+  For ubuntu you can create a fine for that called miniconda3.sh in /etc/profile.d/ (done as root)
+
+an example code block is shown here but use the code produced by your own installer:
+
+> # >>> conda initialize >>>
+> # !! Contents within this block are managed by 'conda init' !!
+> __conda_setup="$('/opt/biotools/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+> if [ $? -eq 0 ]; then
+>     eval "$__conda_setup"
+> else
+>     if [ -f "/opt/biotools/miniconda3/etc/profile.d/conda.sh" ]; then
+>         . "/opt/biotools/miniconda3/etc/profile.d/conda.sh"
+>     else
+>         export PATH="/opt/biotools/miniconda3/bin:$PATH"
+>     fi
+> fi
+> unset __conda_setup
+> # <<< conda initialize <<<
+
+* update the base environment with the command 

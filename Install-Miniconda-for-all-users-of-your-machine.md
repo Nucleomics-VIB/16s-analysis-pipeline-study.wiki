@@ -19,6 +19,8 @@ Note that you could also install it in a docker container and thereby avoid mult
 
  an example code block is shown here but use the code produced by your own installer:
 
+<div style="margin-right: 30px;">
+
 ```
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
@@ -35,6 +37,8 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 ```
+
+</div>
 
 * open a new terminal
 

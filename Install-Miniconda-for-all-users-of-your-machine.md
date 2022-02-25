@@ -21,22 +21,22 @@ Note that you could also install it in a docker container and thereby avoid mult
 
 <div style="margin-right: 30px;">
 
-```
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/opt/biotools/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/opt/biotools/miniconda3/etc/profile.d/conda.sh" ]; then
-        . "/opt/biotools/miniconda3/etc/profile.d/conda.sh"
-    else
-        export PATH="/opt/biotools/miniconda3/bin:$PATH"
-    fi
-fi
-unset __conda_setup
-# <<< conda initialize <<<
-```
+  ```
+  # >>> conda initialize >>>
+  # !! Contents within this block are managed by 'conda init' !!
+  __conda_setup="$('/opt/biotools/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+  if [ $? -eq 0 ]; then
+      eval "$__conda_setup"
+  else
+      if [ -f "/opt/biotools/miniconda3/etc/profile.d/conda.sh" ]; then
+          . "/opt/biotools/miniconda3/etc/profile.d/conda.sh"
+      else
+          export PATH="/opt/biotools/miniconda3/bin:$PATH"
+      fi
+  fi
+  unset __conda_setup
+  # <<< conda initialize <<<
+  ```
 
 </div>
 

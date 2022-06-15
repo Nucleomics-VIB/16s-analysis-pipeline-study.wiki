@@ -399,7 +399,7 @@ The **DADA2** Bioconductor package (v1.22) is an improved version of the origina
 
 We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* posted on github.io <sup name="a5">[5](#dada2tut2021)</sup>
 
-**See DADA2 indert in the dadasnake workflow picture below**
+**See DADA2 insert in the dadasnake workflow picture below**
 
 *[[back-to-top](#top)]*  
 

@@ -400,7 +400,7 @@ The **DADA2** Bioconductor package (v1.22) is an improved version of the origina
 
 We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* posted on github.io <sup name="a5">[5](#dada2tut2021)</sup>
 
-The DADA2 analysis of Pacbio V1V9 reads was published by Callaghan et al <sup name="a4b">[4b](#dada22019)</sup> and a tutorial is [https://github.com/benjjneb/LRASManuscript available online]
+The DADA2 analysis of Pacbio V1V9 reads was published by Callaghan et al <sup name="a4b">[4b](#dada22019)</sup> and a tutorial is [available online](https://github.com/benjjneb/LRASManuscript)
 
 **See DADA2 insert in the dadasnake workflow picture below**
 

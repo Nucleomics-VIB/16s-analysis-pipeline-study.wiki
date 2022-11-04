@@ -402,7 +402,7 @@ We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* po
 
 The DADA2 analysis of Pacbio V1V9 reads was published by Callaghan et al <sup name="a4b">[4b](#dada22019)</sup> and a tutorial is [available online](https://github.com/benjjneb/LRASManuscript)
 
-**See DADA2 insert in the dadasnake workflow picture below**
+![DADA2 Callahan2019](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nar/47/18/10.1093_nar_gkz569/1/m_gkz569fig1.jpeg)
 
 *[[back-to-top](#top)]*  
 

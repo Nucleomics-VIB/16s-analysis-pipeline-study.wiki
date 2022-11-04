@@ -399,6 +399,7 @@ The tools selected here all use DADA2 for the processing of the amplicon data an
 The **DADA2** Bioconductor package (v1.22) is an improved version of the original DADA package and was published by *Callahan et al in 2016* <sup name="a4">[4](#dada22016)</sup>.
 
 We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* posted on github.io <sup name="a5">[5](#dada2tut2021)</sup>
+The DADA2 analysis of Pacbio V1V9 reads was published by Callaghan et al <sup name="a4b">[4b](#dada22019)</sup> and a tutorial is [https://github.com/benjjneb/LRASManuscript available online]
 
 **See DADA2 insert in the dadasnake workflow picture below**
 
@@ -455,6 +456,7 @@ The *[FASAS](https://github.com/capitalbio-bioinfo/FASAS) workflow* <sup name="a
 <a name="silvadb">3</a>: SILVA database v138.1 ([link](https://www.arb-silva.de/documentation/release-1381/)) [↩](#a3)<br>
 <a name="dada22016">4</a>: Callahan et al, 2016 ([doi](https://doi.org/10.1038/nmeth.3869)) [↩](#a4)<br>
 <a name="dada2tut">5</a>: DADA2 v1.16 github.io tutorial ([link](https://benjjneb.github.io/dada2/tutorial.html)) [↩](#a5)<br>
+<a name="dada22019">4b</a>: Callahan et al, 2019 ([doi](https://doi.org/10.1093/nar/gkz569)) [↩](#a4b)<br>
 <a name="dadasnake2020">6</a>: Weißbecker et al, 2020 ([doi](https://doi.org/10.1093/gigascience/giaa135)) [↩](#a6)<br>
 <a name="lotus22021">7</a>: Özkurt et al, 2021 ([doi](https://doi.org/10.1101/2021.12.24.474111), [link](http://lotus2.earlham.ac.uk/index.php)) [↩](#a7)<br>
 <a name="Ampliseq">8</a>: Straub et al, 2020 ([doi](https://doi.org/10.3389/fmicb.2020.550420), [link](https://nf-co.re/ampliseq)) [↩](#a8)<br>

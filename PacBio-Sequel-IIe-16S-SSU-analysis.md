@@ -402,7 +402,7 @@ We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* po
 
 The DADA2 analysis of Pacbio V1V9 reads was published by Callaghan et al <sup name="a4b">[4b](#dada22019)</sup> and a tutorial is [available online](https://github.com/benjjneb/LRASManuscript)
 
-![DADA2 Callahan2019](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nar/47/18/10.1093_nar_gkz569/1/m_gkz569fig1.jpeg)
+![DADA2 Callahan2019](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nar/47/18/10.1093_nar_gkz569/1/m_gkz569fig1.jpeg?Expires=1670357469&Signature=PClLbU~PV~2mf6VJ0rLzKWSI1uKqSF3l8f0JmtbxozU6eD3SfaW14gDoLryEJC9i~yRTbn1OuG3lrAMrm-Gf3a6Vdesju8xCBZkf5rlQ2DtpwUoLk5g8Bosapfs2kfvq2Z9sWqrV~ZlDZ7Xvb2WPZjZLKreG7rDIdLaRtiup2dOp9Tm-J0v23QN3kd9TvVzu5NKt~W4lggKLjNLfZw6YdeywFsz290LdcpaeDmS67hUQf9Z5foF3z4jWwyvM1~6Yi~ehFXD9pVyPUgjkngBLTBUhFB0eYKtm5fu78j95U1oL9sSH1oViEgIPP585IMo2QfDtGETUfWVz2LihggDr3A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
 
 *[[back-to-top](#top)]*  
 

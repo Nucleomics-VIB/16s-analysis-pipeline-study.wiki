@@ -434,7 +434,7 @@ The *Nextflow workflow* Ampliseq <sup name="a8">[8](#Ampliseq)</sup> is only cit
 
 ### FASAS
 
-The *[FASAS](https://github.com/capitalbio-bioinfo/FASAS) workflow* <sup name="a8">[8](#FASAS)</sup> was recently [published](https://peerj.com/articles/14043.pdf) for the analysis of PacBio full length 16S after assembling short reads to complete 16S loci and binning the resulting sequences. Although not applied to long reads, this method could probably be inspired from and adapted to SequelIIe HiFi reads.
+The *[FASAS](https://github.com/capitalbio-bioinfo/FASAS) workflow* <sup name="a8">[8](#FASAS)</sup> was recently [published](https://peerj.com/articles/14043.pdf) for the analysis of de-novo assembled full length 16S from short reads to complete 16S loci and binning the resulting sequences. Although not specifically applied to long reads, this method could probably be inspired from and adapted to SequelIIe HiFi reads.
 
 ![FASAS](https://github.com/capitalbio-bioinfo/FASAS/raw/master/data/project_png/figure1.jpg)
 

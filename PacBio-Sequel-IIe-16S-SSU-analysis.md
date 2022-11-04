@@ -409,6 +409,8 @@ We ran a selection of commands taken from the online *DADA2 tutorial (v1.16)* po
 
 The *dadasnake* **snakemake workflow** <sup name="a6">[6](#dadasnake2020)</sup> is based on DADA2 with addition of QC and annotation steps and performs additional tasks like computing of a tree and classification using several optional tools (dada2, mothur, decipher, blast). We did not perform all possible analyses with the pipeline in order to obtain data comparable with the other tools.
 
+![dadasnake](https://raw.githubusercontent.com/a-h-b/dadasnake/master/documentation/pipeline.png)
+
 ![dadasnake](https://www.researchgate.net/publication/347250622/figure/fig1/AS:983204450275329@1611425616584/Overview-of-the-dadasnake-workflow-for-paired-end-Illumina-sequencing-of-a-fungal-ITS.jpg)
 
 *[[back-to-top](#top)]*  

@@ -258,7 +258,7 @@ Files with extension *.qza* are QIIME2 objects that can be reloaded in QIIME2 to
 
 Files with *.nwk* extension can be uploaded to **[iTol](https://itol.embl.de/)** to visualize the corresponding trees.
 
-The main file present in the results folder is the RMarkdown converted document **[visualize_biom.html](https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/visualize_biom.html)** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
+The main file present in the results folder is the RMarkdown converted document **[visualize_biom.html](http://htmlpreview.github.io/?https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/visualize_biom.html)** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
 
 *[[back-to-top](#top)]*  
 

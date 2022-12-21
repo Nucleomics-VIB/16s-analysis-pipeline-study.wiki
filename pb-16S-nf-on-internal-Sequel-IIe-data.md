@@ -256,7 +256,9 @@ All files ending with *.qzv* are QIIME2 visualization files that can be fed to t
 
 Files with extension *.qza* are QIIME2 objects that can be reloaded in QIIME2 to proceed in the analysis while files with extension *.tsv* are data files that can be used for further analysis (eg. in *R*).
 
-The main file present in the results folder is the RMarkdown converted document **visualize_biom.html** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
+Files with *.nwk* extension can be uploaded to **[iTol](https://itol.embl.de/)** to visualize the corresponding trees.
+
+The main file present in the results folder is the RMarkdown converted document **[visualize_biom.html](https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/visualize_biom.html)** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
 
 *[[back-to-top](#top)]*  
 

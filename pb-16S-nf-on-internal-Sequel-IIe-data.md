@@ -35,7 +35,7 @@ The amplicon sequencing data used in this project was extratcted from sezveral C
 
 The paper reports results obtained from the version#1 mock community available from Zymo.
 
-![Park2021-fig1.png](https://github.com/splaisan/analyses/blob/main/pictures/Park2021-fig1.png)
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)
 
 *[[back-to-top](#top)]*  
 
@@ -93,9 +93,7 @@ The pipeline performs a number pre-processing steps followed by DADA2 and Qiime2
 
 The general workflow is shown in the next figure
 
-
-\includegraphics[width=500pt]{pictures/pipeline_workflow.png}
-
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_pipeline_workflow.png?raw=true)
 
 
 *[[back-to-top](#top)]*  
@@ -110,14 +108,7 @@ The general workflow is shown in the next figure
 
 ## References
 
-<a name="Park2021">1</a>: Park et al, 2021 ([doi](https://doi.org/10.3389/fmicb.2021.715500)) [↩](#a1)<br>
-<a name="SRAtools">2</a>: NCBI SRA tools on github ([link](https://github.com/ncbi/sra-tools)) [↩](#a2)<br>
 <a name="silvadb">3</a>: SILVA database v138.1 ([link](https://www.arb-silva.de/documentation/release-1381/)) [↩](#a3)<br>
-<a name="dada22016">4</a>: Callahan et al, 2016 ([doi](https://doi.org/10.1038/nmeth.3869)) [↩](#a4)<br>
-<a name="dada2tut">5</a>: DADA2 v1.16 github.io tutorial ([link](https://benjjneb.github.io/dada2/tutorial.html)) [↩](#a5)<br>
-<a name="dada22019">4b</a>: Callahan et al, 2019 ([doi](https://doi.org/10.1093/nar/gkz569)) [↩](#a4b)<br>
-<a name="dadasnake2020">6</a>: Weißbecker et al, 2020 ([doi](https://doi.org/10.1093/gigascience/giaa135)) [↩](#a6)<br>
-<a name="lotus22021">7</a>: Özkurt et al, 2021 ([doi](https://doi.org/10.1101/2021.12.24.474111), [link](http://lotus2.earlham.ac.uk/index.php)) [↩](#a7)<br>
-<a name="Ampliseq">8</a>: Straub et al, 2020 ([doi](https://doi.org/10.3389/fmicb.2020.550420), [link](https://nf-co.re/ampliseq)) [↩](#a8)<br>
+<br>
  
 *[[back-to-top](#top)]*

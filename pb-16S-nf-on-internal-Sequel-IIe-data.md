@@ -78,9 +78,7 @@ Two text files were produced to describe and annotate the data and are reproduce
 
 Several published tools were used with PacBio 16S long read amplicons. These tools often use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a3">[3](#silvadb)</sup> is currently chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
 
-**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance *[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*.
-
-
+**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance (*[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*).
 
 **Note:** The copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts appear deferentially affected depending on the bacterial host. This is well documented in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)** for the mock community used in this experiment.
 
@@ -103,10 +101,48 @@ The general workflow is shown in the next figure
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_pipeline_workflow.png?raw=true)
 
+## Nextflow install and setup
+
+The nextflow pipeline is available from github and should be cloned locally on the analysis server. After download of the github repo, the first nextflow run gets 3 Docker images and downloads the classification databases.
+
+During the first run, the docker components (N=3) will be downloaded and installed in the default Docker cache on the server 
+
+* kpinpb/pb-16s-nf-tools
+* kpinpb/pb-16s-nf-qiime
+* kpinpb/pb-16s-vis
 
 *[[back-to-top](#top)]*  
 
 ## Results
+
+Running the nextflow pipeline is very simple and only requires a few arguments to define inputs and outputs and tune the run parameters.
+
+**Note:** By default, the rarefaction depth is computed automatically to include 80% of the samples. In circumstances where all samples need to be included, an arbitrary depth based on the smaller sample(s) can be given as argument in the run command ```--rarefaction_depth <observed smaller depth>``` using the read QC to define the cutoff value.
+
+An example command is provided next with some custome arguments including an arbitrary rarefaction limit.
+
+```
+tooldir="/opt/biotools/pb-16S-nf"
+cd ${tooldir}
+
+# use >= 32 cpu for good performance
+cpu=32
+infolder=<path-to-your-working-folder>
+sample_file=${infolder}/run_samples.tsv
+metadata_file=${infolder}/run_metadata.tsv
+outfolder=<result-folder-name>
+rarefaction=10000
+
+nextflow run main.nf \
+  --input ${sample_file} \
+  --metadata ${metadata_file} \
+  --outdir ${outfolder}_10k \
+  --dada2_cpu ${cpu} \
+  --vsearch_cpu ${cpu} \
+  --cutadapt_cpu ${cpu} \
+  --rarefaction_depth ${rarefaction} \
+  -profile docker
+```
 
 *[[back-to-top](#top)]*  
 

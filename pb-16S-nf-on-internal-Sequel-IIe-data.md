@@ -25,7 +25,7 @@
 
 This page reports the analysis of internal read-sets for the Zymo community obtained from several projects and looks for outlier samples and therefore suspicious runs. 
 
-Note: he present analysis is purely explorative and doe not provide guidelines to declare a run failed.
+**Note:** The present analysis is purely explorative and does not provide guidelines to classify a run as 'good' or 'failed'.
 
 ## Data
 
@@ -45,7 +45,7 @@ The read data was extracted from several project results folders as multi-fastQ 
 
 Two text files were produced to describe and annotate the data and are reproduced below. 
 
-**NOTE:** The columns shown here are required (and their names should be set as shown)
+**Note:** The columns shown here are required (and their names should be set as shown)
 
 * run_samples.tsv
 
@@ -85,7 +85,7 @@ The tools often use DADA2 for the processing of the amplicon data and SILVA as d
 
 We describe here a new nextflow pipeline **[pb-16S-nf](https://github.com/PacificBiosciences/pb-16S-nf) developed by **Khi Pin, Chua** (\@proteinosome) as part of the Pacbio open code hosted on github and which can be used to analyze data obtained with the **[Pacbio 16S method](https://www.pacb.com/wp-content/uploads/Procedure-checklist-Amplification-of-bacterial-full-length-16S-rRNA-gene-with-barcoded-primers.pdf). Khi Pin is actively developing this package further and was very helpful in developing this code and correcting a few issues.
 
-**NOTE:** This Nextflow pipeline is designed to process PacBio HiFi full-length 16S data into high quality amplicon sequence variants (ASVs) using **[QIIME2](https://qiime2.org/)** and **[DADA2](https://benjjneb.github.io/dada2/)**. It provides a set of visualization through the QIIME 2 framework for interactive plotting. The pipeline generates a HTML report for the important statistics and top taxonomies>> (**[taken from the github page](https://github.com/PacificBiosciences/pb-16S-nf)**).
+**Note:** This Nextflow pipeline is designed to process PacBio HiFi full-length 16S data into high quality amplicon sequence variants (ASVs) using **[QIIME2](https://qiime2.org/)** and **[DADA2](https://benjjneb.github.io/dada2/)**. It provides a set of visualization through the QIIME 2 framework for interactive plotting. The pipeline generates a HTML report for the important statistics and top taxonomies>> (**[taken from the github page](https://github.com/PacificBiosciences/pb-16S-nf)**).
 
 The Nextflow pipeline depends on two text files and a matching folder of demultiplexed HiFi fastq files produced by the SMRTLink platform.
 

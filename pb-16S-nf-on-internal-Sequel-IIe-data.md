@@ -29,11 +29,13 @@ This page reports the analysis of internal read-sets for the Zymo community obta
 
 ## Data
 
-The amplicon sequencing data used in this project was extratcted from sezveral Core projects where the same Zymo control DNA was amplified and sequenced using the Pacbio protocol and various combinations of pbarcodes primers (depending on teeach project).
+The amplicon sequencing data used in this project was extratcted from several Nucleomics Core projects where the same Zymo control DNA was amplified and sequenced using the Pacbio protocol and various combinations of barcodes primers (depending on each project).
 
 ### Mock community
 
 The paper reports results obtained from the version#1 mock community available from Zymo.
+In order to validate the workflow, we collected barcoded positive control samples from 5 Nucleomics Core 16S Sequel-IIe experiments and used them to compare pb-16S-nf results to the theoretical distribution present in the **[Zymo mock community](https://files.zymoresearch.com/datasheets/ds1706_zymobiomics_microbial_community_standards_data_sheet.pdf)**
+
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)
 

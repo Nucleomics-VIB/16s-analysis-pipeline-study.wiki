@@ -318,6 +318,8 @@ A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_renamed_phylotree_mafft_unrooted_6smpl.png?raw=true)
 
+*[[back-to-top](#top)]*  
+
 ## Conclusion
 
 The **pb-16s-nf** pipeline is *fast* and *stable* and allows analysis of multiple barcoded samples obtained from PacBio Sequel-IIe runs with minimal user setup (preparing both *samples.tsv* and *metadata.tsv*).

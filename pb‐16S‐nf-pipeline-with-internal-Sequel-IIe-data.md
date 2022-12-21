@@ -11,7 +11,7 @@
 
 **[Selected tools](#selected-tools)**
 
-* **[pb-16S-nf](#pb16snf)**
+* **[pb-16S-nf](#pb16Snf)**
 
 **[Results](#results)**
 
@@ -87,6 +87,8 @@ Several published tools were used with PacBio 16S long read amplicons. These too
 
 **Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers, and hence absent from the data.
 
+*[[back-to-top](#top)]*  
+
 ### pb-16S-nf
 
 We describe here a new nextflow pipeline **[pb-16S-nf](https://github.com/PacificBiosciences/pb-16S-nf) developed by **Khi Pin, Chua** (\@proteinosome) as part of the Pacbio open code hosted on github and which can be used to analyze data obtained with the **[Pacbio 16S method](https://www.pacb.com/wp-content/uploads/Procedure-checklist-Amplification-of-bacterial-full-length-16S-rRNA-gene-with-barcoded-primers.pdf). Khi Pin is actively developing this package further and was very helpful in developing this code and correcting a few issues.
@@ -100,6 +102,8 @@ The pipeline performs a number pre-processing steps followed by DADA2 and Qiime2
 The general workflow is shown in the next figure
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_pipeline_workflow.png?raw=true)
+
+*[[back-to-top](#top)]*  
 
 #### Nextflow install and setup
 

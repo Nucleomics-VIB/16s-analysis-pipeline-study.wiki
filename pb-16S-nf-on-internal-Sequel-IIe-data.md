@@ -101,7 +101,7 @@ The general workflow is shown in the next figure
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_pipeline_workflow.png?raw=true)
 
-## Nextflow install and setup
+#### Nextflow install and setup
 
 The nextflow pipeline is available from github and should be cloned locally on the analysis server. After download of the github repo, the first nextflow run gets 3 Docker images and downloads the classification databases.
 
@@ -143,6 +143,113 @@ nextflow run main.nf \
   --rarefaction_depth ${rarefaction} \
   -profile docker
 ```
+
+The run outputs progress information as shown next
+
+```
+Launching `main.nf` [confident_fermat] DSL2 - revision: 6990708c9f
+
+  Parameters set for pb-16S-nf pipeline for PacBio HiFi 16S
+  =========================================================
+  Number of samples in samples TSV: 6
+  Filter input reads above Q: 20
+  Trim primers with cutadapt: Yes
+  Forward primer: AGRGTTYGATYMTGGCTCAG
+  Reverse primer: AAGTCGTAACAAGGTARCY
+  Minimum amplicon length filtered in DADA2: 1000
+  Maximum amplicon length filtered in DADA2: 1600
+  maxEE parameter for DADA2 filterAndTrim: 2
+  minQ parameter for DADA2 filterAndTrim: 0
+  Pooling method for DADA2 denoise process: pseudo
+  Minimum number of samples required to keep any ASV: 1
+  Minimum number of reads required to keep any ASV: 5
+  Taxonomy sequence database for VSEARCH: /opt/biotools/pb-16S-nf/databases/GTDB_ssu_all_r207.qza
+  Taxonomy annotation database for VSEARCH: /opt/biotools/pb-16S-nf/databases/GTDB_ssu_all_r207.taxonomy.qza
+  Skip Naive Bayes classification: false
+  SILVA database for Naive Bayes classifier: /opt/biotools/pb-16S-nf/databases/silva_nr99_v138.1_wSpecies_train_set.fa.gz
+  GTDB database for Naive Bayes classifier: /opt/biotools/pb-16S-nf/databases/GTDB_bac120_arc53_ssu_r207_fullTaxo.fa.gz
+  RefSeq + RDP database for Naive Bayes classifier: /opt/biotools/pb-16S-nf/databases/RefSeq_16S_6-11-20_RDPv16_fullTaxo.fa.gz
+  VSEARCH maxreject: 100
+  VSEARCH maxaccept: 100
+  VSEARCH perc-identity: 0.97
+  QIIME 2 rarefaction curve sampling depth: 10000
+  Number of threads specified for cutadapt: 80
+  Number of threads specified for DADA2: 80
+  Number of threads specified for VSEARCH: 80
+  Script location for HTML report generation: /opt/biotools/pb-16S-nf/scripts/visualize_biom.Rmd
+  Container enabled via docker/singularity: true
+  Version of Nextflow pipeline: 0.4
+
+executor >  Local (35)
+[16/961acc] process > pb16S:write_log                      [100%] 1 of 1
+[18/96f98f] process > pb16S:QC_fastq (3)                   [100%] 6 of 6
+[fd/90ad41] process > pb16S:cutadapt (6)                   [100%] 6 of 6
+[87/d217c6] process > pb16S:QC_fastq_post_trim (6)         [100%] 6 of 6
+[3b/1d189f] process > pb16S:collect_QC                     [100%] 1 of 1
+[77/b05b00] process > pb16S:prepare_qiime2_manifest        [100%] 1 of 1
+[05/7b5f13] process > pb16S:import_qiime2                  [100%] 1 of 1
+[ea/578c10] process > pb16S:demux_summarize                [100%] 1 of 1
+[bb/3dc94d] process > pb16S:dada2_denoise                  [100%] 1 of 1
+[f3/8da1e4] process > pb16S:filter_dada2                   [100%] 1 of 1
+[1d/f0b337] process > pb16S:dada2_qc (1)                   [100%] 1 of 1
+[76/9c0007] process > pb16S:qiime2_phylogeny_diversity (1) [100%] 1 of 1
+[2c/44c38b] process > pb16S:dada2_rarefaction (1)          [100%] 1 of 1
+[02/5a6f6a] process > pb16S:class_tax                      [100%] 1 of 1
+[1d/f3a1b4] process > pb16S:dada2_assignTax                [100%] 1 of 1
+[4c/051df4] process > pb16S:export_biom                    [100%] 1 of 1
+[14/a4333e] process > pb16S:barplot_nb (1)                 [100%] 1 of 1
+[0c/f2be75] process > pb16S:barplot (1)                    [100%] 1 of 1
+[86/8cbd2e] process > pb16S:html_rep (1)                   [100%] 1 of 1
+[ea/771e6b] process > pb16S:krona_plot                     [100%] 1 of 1
+Completed at: 20-Dec-2022 14:08:30
+Duration    : 13m 45s
+CPU hours   : 17.3
+Succeeded   : 35
+```
+
+The main output folder has the following standard structure:
+
+```
+cutadapt_summary
+dada2
+filtered_input_FASTQ
+import_qiime
+nb_tax
+parameters.txt
+results
+summary_demux
+trimmed_primers_FASTQ
+```
+
+**Note:** The **results** folder contains symbolic links to all final key files and 4 folders which can all be forwarded to the customer as-is (!follow symlinks during copy to include the core-metrics-diversity folder!)
+
+```
+alpha-rarefaction-curves.qzv
+best_tax_merged_freq_tax.tsv
+best_taxonomy.tsv
+best_taxonomy_withDB.tsv
+best_tax.qza
+core-metrics-diversity/
+dada2_qc.tsv
+dada2_stats.qzv
+dada2_table.qzv
+feature-table-tax.biom
+feature-table-tax_vsearch.biom
+krona.qzv
+merged_freq_tax.qzv
+phylogeny_diversity/
+rarefaction_depth_suggested.txt
+reads_QC/
+samplefile.txt
+stats.tsv
+tax_export/
+taxonomy_barplot_nb.qzv
+taxonomy_barplot_vsearch.qzv
+taxonomy.vsearch.qza
+visualize_biom.html
+vsearch_merged_freq_tax.tsv
+```
+
 
 *[[back-to-top](#top)]*  
 

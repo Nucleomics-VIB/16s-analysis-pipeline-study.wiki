@@ -49,7 +49,7 @@ Two text files were produced to describe and annotate the data and are reproduce
 
 **Note:** The columns shown here are required (and their names should be set as shown)
 
-* run_samples.tsv
+* **run_samples.tsv**
 
 | sample-id           | absolute-file-path                                                    |
 |---------------------|-----------------------------------------------------------------------|
@@ -60,7 +60,7 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
 | 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
 
-* run_metadata.tsv
+* **run_metadata.tsv**
 
 | sample_name         | condition |
 |---------------------|-----------|
@@ -81,7 +81,7 @@ Several published tools were used with PacBio 16S long read amplicons.
 
 The tools often use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a3">[3](#silvadb)</sup> is currently chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
 
-**Note:** A OTU is often associated with s single organism, this is not necessarily true for an ASV which could correspond to a specific 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name ASV). For this reason, summing up the ASV copies will not give the count of individual organism but instead create counts larger than the truth.
+**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*ampliccon specific variant*) which could correspond to a specific 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead create counts larger than the truth.
 
 ### pb-16S-nf
 

@@ -264,6 +264,50 @@ The main file present in the results folder is the RMarkdown converted document 
 
 ## Discussion
 
+The effect of rarefaction on the number of retained samples can be seen by plotting the file **alpha-rarefaction-curves.qzv**.
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_alpha_rarefaction_6smpl.png?raw=true)
+
+As other illustration we show below two of the plots produced by the pipeline and showing multi dimensional principal component analyses results
+
+* Bray Curtis
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_bray_curtis_6smpl.png?raw=true)
+
+* Weighted unifrac
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_weighted_unifrac_6smpl.png?raw=true)
+
+The viewer can also produce pictures for other results present in the results folder among which the two classification outcomes produced by the workflow for our Zymo samples. The *Vsearch* classification is sometimes more accurate and is based only on **Vsearch** best hits while the **Naive Bayes Classifier** is based on multiple search results and may be more complete but may sometimes include absent species (see doc on github)).
+
+* taxonomy_barplot_nb.qzv
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_nb_6smpl.png?raw=true)
+
+* taxonomy_barplot_vsearch.qzv
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_vsearch_6smpl.png?raw=true)
+
+When compared to the theoretical distribution shown in the first part of this report, experimental results are nicely concordant.
+
+Additional plots can be produced like the **Krona** classification shown next (sample bc1008-bc1075)
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_krona_4112_bc1008-bc1075.png?raw=true)
+
+Various tables (.qzv) can be converted to pretty tables in the viewer as well.
+
+As example, the content of **dada2_stats.qzv** (this table is also present in the html report)
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_dada2_stats_6smpl.png?raw=true)
+
+A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\url{https://github.com/arklumpus/TreeViewer}} or **iTol** \footnote{\url{https://itol.embl.de/}} and the file *phylotree_mafft_rooted.nwk* (note that, in the current version of the pipeline, the the tree shows the ASV labels rather than the stain names)
+
+**REM:** iTol outputs are shown next
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_renamed_phylotree_mafft_unrooted_6smpl.png?raw=true)
+
+## Conclusion
+
 The **pb-16s-nf** pipeline is *fast* and *stable* and allows analysis of multiple barcoded samples obtained from PacBio Sequel-IIe runs with minimal user setup (preparing both *samples.tsv* and *metadata.tsv*).
 
 *Note*: Additional metadata columns can be passed to the tool and will be saved in the qiime2 objects, allowing advanced graphics production and follow-up analyses.

@@ -278,7 +278,7 @@ As other illustration we show below two of the plots produced by the pipeline an
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_weighted_unifrac_6smpl.png?raw=true)
 
-The viewer can also produce pictures for other results present in the results folder among which the two classification outcomes produced by the workflow for our Zymo samples. The *Vsearch* classification is sometimes more accurate and is based only on **Vsearch** best hits while the **Naive Bayes Classifier** is based on multiple search results and may be more complete but may sometimes include absent species (see doc on github)).
+The viewer can also produce pictures for other results present in the results folder among which the two classification outcomes produced by the workflow for our Zymo samples. The **Naive Bayes Classifier** is based on multiple search results and may be more complete but may sometimes include absent species (see doc on github) while the *Vsearch* classification is sometimes more accurate and is based only on **Vsearch** best hits.
 
 * **taxonomy_barplot_nb.qzv**
 
@@ -300,7 +300,7 @@ As example, the content of **dada2_stats.qzv** (this table is also present in th
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_dada2_stats_6smpl.png?raw=true)
 
-A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\url{https://github.com/arklumpus/TreeViewer}} or **iTol** \footnote{\url{https://itol.embl.de/}} and the file *phylotree_mafft_rooted.nwk* (note that, in the current version of the pipeline, the the tree shows the ASV labels rather than the stain names)
+A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\url{https://github.com/arklumpus/TreeViewer}} or **iTol** \footnote{\url{https://itol.embl.de/}} and the file *phylotree_mafft_rooted.nwk* (note that, in the current version of the pipeline, the the tree shows the ASV labels rather than the stain names). The picture below has been edited to show the classification on the tips.
 
 **REM:** iTol outputs are shown next
 

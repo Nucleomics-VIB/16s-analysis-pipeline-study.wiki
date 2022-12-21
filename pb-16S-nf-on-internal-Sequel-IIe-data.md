@@ -85,8 +85,8 @@ The tools often use DADA2 for the processing of the amplicon data and SILVA as d
 
 **Note:** The copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts appear deferentially affected depending on the bacterial host. This is well documented for the mock community used in this experiment in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)**.
 
-![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber?raw=true)
-![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber2?raw=true)
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber.png?raw=true)
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber2.png?raw=true)
 
 ### pb-16S-nf
 

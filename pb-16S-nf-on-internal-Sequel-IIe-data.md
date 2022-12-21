@@ -43,7 +43,9 @@ The paper reports results obtained from the version#1 mock community available f
 
 The read data was extracted from several project results folders as multi-fastQ files and labelled by the project internal code.
 
-Two text files were produced to describe and annotate the data and are reproduced below
+Two text files were produced to describe and annotate the data and are reproduced below. 
+
+**NOTE:** The columns shown here are required (and their names should be set as shown)
 
 * run_samples.tsv
 
@@ -54,12 +56,9 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4296_bc1022--bc1060 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4296_bc1022--bc1060.fastq.gz |
 | 4112_bc1008--bc1075 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4112_bc1008--bc1075.fastq.gz |
 | 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
-| 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
 | 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
 
 * run_metadata.tsv
-
-\footnotesize
 
 | sample_name         | condition |
 |---------------------|-----------|
@@ -94,13 +93,9 @@ The pipeline performs a number pre-processing steps followed by DADA2 and Qiime2
 
 The general workflow is shown in the next figure
 
-\begin{center}
 
 \includegraphics[width=500pt]{pictures/pipeline_workflow.png}
 
-\end{center}
-
-\newpage
 
 
 *[[back-to-top](#top)]*  

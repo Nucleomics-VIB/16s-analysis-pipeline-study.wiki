@@ -36,7 +36,6 @@ The amplicon sequencing data used in this project was extratcted from several Nu
 The paper reports results obtained from the version#1 mock community available from Zymo.
 In order to validate the workflow, we collected barcoded positive control samples from 5 Nucleomics Core 16S Sequel-IIe experiments and used them to compare pb-16S-nf results to the theoretical distribution present in the **[Zymo mock community](https://files.zymoresearch.com/datasheets/ds1706_zymobiomics_microbial_community_standards_data_sheet.pdf)**
 
-
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)
 
 *[[back-to-top](#top)]*  
@@ -79,7 +78,9 @@ Two text files were produced to describe and annotate the data and are reproduce
 
 Several published tools were used with PacBio 16S long read amplicons. These tools often use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a3">[3](#silvadb)</sup> is currently chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
 
-**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance.
+**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance *[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*.
+
+
 
 **Note:** The copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts appear deferentially affected depending on the bacterial host. This is well documented in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)** for the mock community used in this experiment.
 

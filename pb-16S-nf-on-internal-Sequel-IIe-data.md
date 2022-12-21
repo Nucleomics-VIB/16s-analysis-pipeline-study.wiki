@@ -250,6 +250,13 @@ visualize_biom.html
 vsearch_merged_freq_tax.tsv
 ```
 
+The results of this run are shared next to this report in the **[Zymo-SequelIIe-Hifi_results_local](https://github.com/splaisan/analyses/tree/main/uploads/pb-16S-nf_10k_results)** folder to allow more exploration of this typical data.
+
+All files ending with *.qzv* are QIIME2 visualization files that can be fed to the online QIIME2-Viewer (https://view.qiime2.org/) to create and customize plots or tables.
+
+Files with extension *.qza* are QIIME2 objects that can be reloaded in QIIME2 to proceed in the analysis while files with extension *.tsv* are data files that can be used for further analysis (eg. in *R*).
+
+The main file present in the results folder is the RMarkdown converted document **visualize_biom.html** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
 
 *[[back-to-top](#top)]*  
 

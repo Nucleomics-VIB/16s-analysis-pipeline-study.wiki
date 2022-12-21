@@ -280,11 +280,11 @@ As other illustration we show below two of the plots produced by the pipeline an
 
 The viewer can also produce pictures for other results present in the results folder among which the two classification outcomes produced by the workflow for our Zymo samples. The *Vsearch* classification is sometimes more accurate and is based only on **Vsearch** best hits while the **Naive Bayes Classifier** is based on multiple search results and may be more complete but may sometimes include absent species (see doc on github)).
 
-* taxonomy_barplot_nb.qzv
+* **taxonomy_barplot_nb.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_nb_6smpl.png?raw=true)
 
-* taxonomy_barplot_vsearch.qzv
+* **taxonomy_barplot_vsearch.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_vsearch_6smpl.png?raw=true)
 

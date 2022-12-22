@@ -227,7 +227,7 @@ summary_demux
 trimmed_primers_FASTQ
 ```
 
-**Note:** The **results** folder contains symbolic links to all final key files and 4 folders which can all be forwarded to the customer as-is (!follow symlinks during copy to include the core-metrics-diversity folder!)
+**Note:** The **results** folder contains symbolic links to all final key files and 4 folders which can all be forwarded to the customer as-is (!follow symlinks during copy to include the **core-metrics-diversity** folder!)
 
 ```
 alpha-rarefaction-curves.qzv

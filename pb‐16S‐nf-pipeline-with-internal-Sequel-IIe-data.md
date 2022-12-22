@@ -135,7 +135,7 @@ The reference databases used in this pipeline for the **Naive Bayes classifier**
 
 * **RefSeq_16S_6-11-20_RDPv16_fullTaxo**
 
-For VSEARCH, the dabase used is **GTDB_ssu_all_r207**
+For **VSEARCH**, the dabase used is **GTDB_ssu_all_r207**
 
 An example command is provided next with some custome arguments including an arbitrary rarefaction limit.
 

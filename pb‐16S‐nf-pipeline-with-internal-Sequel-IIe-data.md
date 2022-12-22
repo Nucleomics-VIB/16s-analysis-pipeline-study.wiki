@@ -61,7 +61,7 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
 | 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
 
-**Note:** The full path to each FastQ file should be adapted to your own storage for the code to work; You can find Zymo sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. When new projects are sequenced, additional samples will be added in that folder (containing 6 samples as of today). 
+**Note:** The full path to each FastQ file should be adapted to your own storage for the code to work. You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. When new projects are sequenced that include that positive control sample, the corresponding FastQ will be added in that folder (currently containing 6 samples). 
 
 * **run_metadata.tsv**
 

@@ -235,7 +235,6 @@ best_tax_merged_freq_tax.tsv
 best_taxonomy.tsv
 best_taxonomy_withDB.tsv
 best_tax.qza
-core-metrics-diversity/
 dada2_qc.tsv
 dada2_stats.qzv
 dada2_table.qzv
@@ -244,6 +243,7 @@ feature-table-tax_vsearch.biom
 krona.qzv
 merged_freq_tax.qzv
 phylogeny_diversity/
+phylogeny_diversity/core-metrics-diversity/
 rarefaction_depth_suggested.txt
 reads_QC/
 samplefile.txt

@@ -268,7 +268,7 @@ Files with *.nwk* extension can be uploaded to **[iTol](https://itol.embl.de/)**
 
 The main file present in the results folder is the RMarkdown converted document **[visualize_biom.html](http://htmlpreview.github.io/?https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/visualize_biom.html)** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
 
-The pipeline also exports **.biom** objects which can be loaded using R package like **[Phyloseq](https://www.bioconductor.org/packages/release/bioc/html/phyloseq.html)** to proceed with deeper analysis of the data.
+The pipeline also exports **.biom** objects which can be loaded using R package like **[Phyloseq](https://www.bioconductor.org/packages/release/bioc/html/phyloseq.html)** to proceed with deeper analysis of the data. Please refer to **[Phyloseq vignettes](https://www.bioconductor.org/packages/release/bioc/vignettes/phyloseq/inst/doc/phyloseq-analysis.html)** for a starter.
 
 *[[back-to-top](#top)]*  
 
@@ -338,7 +338,7 @@ The height expected species were found back, although with slightly different na
 
 The pipeline produces a variety of outputs that can be fed to other Qiime2 methods or imported into R for advanced analysis.
 
-For more advanced follow-up analyzes, the user can use the many tools present in the **[Qiime2 package](https://qiime2.org/)** and get support from the **[Qiime2 Forum](https://forum.qiime2.org/)** as well as import the objects in R and create custom plots or downstream analyses there using the **[qiime2R R package](https://github.com/jbisanz/qiime2R)** (see **[tutorial on the qiime2 pages](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121)**)
+For more advanced follow-up analyzes, the user can use the many tools present in the **[Qiime2 package](https://qiime2.org/)** and get support from the **[Qiime2 Forum](https://forum.qiime2.org/)** as well as import the objects in R and create custom plots or downstream analyses there using the **[qiime2R R package](https://github.com/jbisanz/qiime2R)** (see **[tutorial on the qiime2 pages](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121)**). Deeper analysis of the data can also be done using **Phyloseq** and other R packages.
 
 *[[back-to-top](#top)]*  
 

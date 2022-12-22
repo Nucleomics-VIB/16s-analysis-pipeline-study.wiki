@@ -154,6 +154,17 @@ nextflow run main.nf \
 
 The run outputs progress information as shown next
 
+The reference databases used in this pipeline for the **Naive Bayes classifier** are:
+
+* **SILVA: nr99_v138.1_wSpecies_train_set**
+
+* **GTDB: GTDB_bac120_arc53_ssu_r207_fullTaxo**
+
+* **RefSeq_16S_6-11-20_RDPv16_fullTaxo**
+
+For VSEARCH, the dabase used is **GTDB_ssu_all_r207**
+
+
 ```
 Launching `main.nf` [confident_fermat] DSL2 - revision: 6990708c9f
 

@@ -268,6 +268,8 @@ Files with *.nwk* extension can be uploaded to **[iTol](https://itol.embl.de/)**
 
 The main file present in the results folder is the RMarkdown converted document **[visualize_biom.html](http://htmlpreview.github.io/?https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/visualize_biom.html)** reporting all QC metrics and key findings through the user browser. Tables in that file are live and can be filtered.
 
+The pipeline also exports **.biom** objects which can be loaded using R package like **[Phyloseq](https://www.bioconductor.org/packages/release/bioc/html/phyloseq.html)** to proceed with deeper analysis of the data.
+
 *[[back-to-top](#top)]*  
 
 ## Discussion

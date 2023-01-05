@@ -310,7 +310,9 @@ The viewer can also produce pictures for other results present in the results fo
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_vsearch_6smpl.png?raw=true)
 
-When compared to the theoretical distribution shown in the first part of this report, experimental results are nicely concordant.
+When compared to the theoretical distribution shown next, experimental results are nicely concordant except for some species name differences.
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)
 
 *[[back-to-top](#top)]*  
 

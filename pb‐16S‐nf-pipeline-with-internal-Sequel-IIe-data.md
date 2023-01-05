@@ -421,6 +421,8 @@ The effect of rarefaction on the number of retained samples can be seen by plott
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_alpha_rarefaction_6smpl.png?raw=true)
 
+With a rarefaction value of 10000, all samples are included in the analysis while when runnnig the pipeline in automatic mode, one of the samples would be excluded (80% inclusion aimed by default).
+
 As other illustration we show below two of the plots produced by the pipeline and showing multi dimensional principal component analyses results
 
 * Bray Curtis

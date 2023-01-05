@@ -231,13 +231,14 @@ cd ${tooldir}
 
 # use >= 32 cpu for good performance
 cpu=32
+
 infolder=<path-to-your-working-folder>
 sample_file=${infolder}/run_samples.tsv
 metadata_file=${infolder}/run_metadata.tsv
 outfolder=<result-folder-name>
 rarefaction=10000
 
-# pipeline default
+# pipeline default (run with -help to discover more default valmues)
 #  --min_asv_totalfreq    Total frequency of any ASV must be above this threshold
 #                         across all samples to be retained. Set this to 0 to disable filtering
 #                         (default 5)
@@ -246,7 +247,6 @@ rarefaction=10000
 
 minasvfreq=5
 minasv=1 
-
 
 nextflow run main.nf \
   --input ${sample_file} \

@@ -33,7 +33,7 @@ The amplicon sequencing data used in this project was extratcted from several Nu
 
 ### Mock community
 
-The paper reports results obtained from the version#1 mock community available from Zymo.
+The paper reports results obtained from the version#1 mock community available from Zymo (aka **Zymo community (D6305)**).
 In order to validate the workflow, we collected barcoded positive control samples from 5 Nucleomics Core 16S Sequel-IIe experiments and used them to compare pb-16S-nf results to the theoretical distribution present in the **[Zymo mock community](https://files.zymoresearch.com/datasheets/ds1706_zymobiomics_microbial_community_standards_data_sheet.pdf)**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)

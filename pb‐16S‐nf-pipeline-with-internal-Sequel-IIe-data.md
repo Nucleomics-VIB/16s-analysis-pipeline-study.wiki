@@ -247,16 +247,20 @@ An example command is provided next with some custome arguments including an arb
 ```
 # full path to where your pulled the github repo
 tooldir="/opt/biotools/pb-16S-nf"
+
+# move to the repo folder as we wil work from there
 cd ${tooldir}
 
 # use >= 32 cpu for good performance
 cpu=32
 
-# edit to match your own if different
+# edit the next variable to the the full path to your working folder
 infolder=<full path to your working folder>
+
+# give a name for the pipeline result folder
 outfolder="${infolder}/nextflow_results"
 
-cd ${infolder}
+# define the full path to the two input files
 sample_file=${infolder}/run_samples.tsv
 metadata_file=${infolder}/run_metadata.tsv
 

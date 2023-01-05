@@ -61,7 +61,26 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
 | 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
 
-**Note:** The full path to each FastQ file should be adapted to your own storage for the code to work. You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. When new projects are sequenced that include that positive control sample, the corresponding FastQ will be added in that folder (currently containing 6 samples). 
+You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. 
+
+```
+
+# copy the data locally to repeat this study
+cd <workdir>
+mkdir -p pb-16S-nf_data && cd pb-16S-nf_data
+rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads .
+rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/run*.tsv .
+```
+
+**Note:** The full path to each FastQ file in **run_samples.tsv** should be adapted to your own storage for the code to work. 
+
+```
+# adapth the path to your local path in run_samples.tsv
+curpath=$PWD
+sed -i 's#/mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data#'${curpath}'#' run_samples.tsv
+```
+
+When new projects are sequenced that include that positive control sample, the corresponding FastQ will be added in that folder (currently containing 6 samples). 
 
 * **run_metadata.tsv**
 
@@ -74,7 +93,7 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4128_bc1005--bc1107 | control   |
 | 4356_bc1005--bc1112 | control   |
 
-**Note:** additional metadata columns can be added to the right of the metadata file and will be fowarded in the QIIME objects for later use.
+**Note:** additional metadata columns can be added to the right of the metadata file and will be fowarded in the QIIME objects for later use in grouping and labelling of the results.
 
 *[[back-to-top](#top)]*  
 

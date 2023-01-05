@@ -481,7 +481,7 @@ The height expected species were found back, although with slightly different na
 
 Local alignmenent of the three Listeria ASV sequences show only a single nucleotide difference between any two of them, highlighting the sensitivity and precision of the Pacbio 16S sequencing approach.
 
-![](https://github.com/splaisan/analyses/blob/main/pictures/Listeria_ASVs.png?raw=true)
+![](https://github.com/Nucleomics-VIB/16S_analysis_pipeline/blob/main/pictures/Listeria_ASVs.png?raw=true)
 
 The pipeline produces a variety of outputs that can be fed to other Qiime2 methods or imported into R for advanced analysis.
 

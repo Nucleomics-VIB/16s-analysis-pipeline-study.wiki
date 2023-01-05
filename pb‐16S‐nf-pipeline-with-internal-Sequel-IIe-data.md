@@ -483,6 +483,8 @@ Local alignmenent of the three Listeria ASV sequences show only a single nucleot
 
 ![](https://github.com/Nucleomics-VIB/16S_analysis_pipeline/blob/main/pictures/Listeria_ASVs.png?raw=true)
 
+**Rem:** Only the first three lines of the multiple alignment are shown here to highlight SNVs.
+
 The pipeline produces a variety of outputs that can be fed to other Qiime2 methods or imported into R for advanced analysis.
 
 For more advanced follow-up analyzes, the user can use the many tools present in the **[Qiime2 package](https://qiime2.org/)** and get support from the **[Qiime2 Forum](https://forum.qiime2.org/)** as well as import the objects in R and create custom plots or downstream analyses there using the **[qiime2R R package](https://github.com/jbisanz/qiime2R)** (see **[tutorial on the qiime2 pages](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121)**). Deeper analysis of the data can also be done using **Phyloseq** and other R packages.

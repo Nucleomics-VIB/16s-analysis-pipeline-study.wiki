@@ -421,11 +421,11 @@ With a rarefaction value of 10000, all samples are included in the analysis whil
 
 As other illustration we show below two of the plots produced by the pipeline and showing multi dimensional principal component analyses results
 
-* Bray Curtis
+* **Bray Curtis** (phylogeny_diversity/core-metrics-diversity/bray_curtis_emperor.qzv)
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_bray_curtis_6smpl.png?raw=true)
 
-* Weighted unifrac
+* **Weighted unifrac** (phylogeny_diversity/core-metrics-diversity/weighted_unifrac_emperor.qzv)
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_weighted_unifrac_6smpl.png?raw=true)
 
@@ -433,11 +433,11 @@ The viewer can also produce pictures for other results present in the results fo
 
 *[[back-to-top](#top)]*  
 
-* **taxonomy_barplot_nb.qzv**
+* **phylogeny_diversity/taxonomy_barplot_nb.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_nb_6smpl.png?raw=true)
 
-* **taxonomy_barplot_vsearch.qzv**
+* **phylogeny_diversity/taxonomy_barplot_vsearch.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_vsearch_6smpl.png?raw=true)
 
@@ -455,7 +455,7 @@ Various tables (.qzv) can be converted to pretty tables in the viewer as well.
 
 *[[back-to-top](#top)]*  
 
-As example, the content of **dada2_stats.qzv** (this table is also present in the html report)
+As example, the content of **phylogeny_diversity/dada2_stats.qzv** (this table is also present in the html report)
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_dada2_stats_6smpl.png?raw=true)
 

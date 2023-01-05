@@ -447,11 +447,11 @@ When compared to the theoretical distribution shown next, experimental results a
 
 *[[back-to-top](#top)]*  
 
-Additional plots can be produced like the **Krona** classification shown next (sample bc1008-bc1075)
+Additional plots can be produced from the **Krona** classification results saved in **krona_html** and shown next for sample bc1008-bc1075
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_krona_4112_bc1008-bc1075.png?raw=true)
 
-Various tables (.qzv) can be converted to pretty tables in the viewer as well.
+**Note:** Various tables (.qzv) can be converted to pretty tables in the viewer as well.
 
 *[[back-to-top](#top)]*  
 

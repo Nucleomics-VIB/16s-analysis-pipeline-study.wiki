@@ -9,7 +9,7 @@
 * **[Mock community](#mock-community)**
 * **[Sequencing DATA](#sequencing-data)**
 
-**[Selected Pipeline tool](#selected-pipeline-tools)**
+**[Selected Pipeline tool](#selected-pipeline-tool)**
 
 **[Results](#results)**
 

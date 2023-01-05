@@ -51,9 +51,9 @@ In order to validate the workflow, we collected barcoded positive control sample
 
 ### Sequencing DATA
 
-The read data was extracted from several project results folders as multi-fastQ files and labelled by the project internal code.
+The FastQ read data for the **Zymo community (D6305)** sample included in several project was collected and labelled by the project internal code.
 
-You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. F>or each new projects including the Zymo positive control sample, the corresponding FastQ will be added in that folder (currently containing 6+ samples). 
+You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. For each new projects including the Zymo positive control sample, the corresponding FastQ will be added in that folder (currently containing 6+ samples). 
 
 ```
 # copy the data locally to repeat this study

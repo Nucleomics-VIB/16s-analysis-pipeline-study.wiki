@@ -44,9 +44,19 @@ In order to validate the workflow, we collected barcoded positive control sample
 
 The read data was extracted from several project results folders as multi-fastQ files and labelled by the project internal code.
 
+You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. F>or each new projects including the Zymo positive control sample, the corresponding FastQ will be added in that folder (currently containing 6+ samples). 
+
+```
+# copy the data locally to repeat this study
+cd <path-to-your-working-folder>
+mkdir -p pb-16S-nf_data && cd pb-16S-nf_data
+rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads .
+rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/run*.tsv .
+```
+
 Two text files were produced to describe and annotate the data and are reproduced below. 
 
-**Note:** The columns shown here are required (and their names should be set as shown)
+**Note:** The columns shown here are required (and **their names should be set as shown**)
 
 * **run_samples.tsv**
 
@@ -59,25 +69,13 @@ Two text files were produced to describe and annotate the data and are reproduce
 | 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
 | 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
 
-You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. 
-
-```
-# copy the data locally to repeat this study
-cd <path-to-your-working-folder>
-mkdir -p pb-16S-nf_data && cd pb-16S-nf_data
-rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads .
-rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/run*.tsv .
-```
-
-**Note:** The full path to each FastQ file in **run_samples.tsv** should be adapted to your own storage for the code to work. 
+**Note:** The full path to each FastQ file in **run_samples.tsv** should be adapted to your own local copy for the code to work. 
 
 ```
 # adapth the path to your local path in run_samples.tsv
 curpath=$PWD
 sed -i 's#/mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data#'${curpath}'#' run_samples.tsv
 ```
-
-When new projects are sequenced that include that positive control sample, the corresponding FastQ will be added in that folder (currently containing 6 samples). 
 
 * **run_metadata.tsv**
 

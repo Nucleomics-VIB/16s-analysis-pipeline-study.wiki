@@ -243,7 +243,7 @@ An example command is provided next with some custome arguments including an arb
 # full path to where your pulled the github repo
 tooldir="/opt/biotools/pb-16S-nf"
 
-# move to the repo folder as we wil work from there
+# move to the pb-16s-nf repo folder, as we will work from there and read/write to the project working folder
 cd ${tooldir}
 
 # use >= 32 cpu for good performance

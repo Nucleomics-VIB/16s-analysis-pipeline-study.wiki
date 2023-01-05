@@ -38,6 +38,15 @@ In order to validate the workflow, we collected barcoded positive control sample
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_D6305_distribution.png?raw=true)
 
+**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance (*[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*).
+
+**Note:** The copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts appear deferentially affected depending on the bacterial host. This is well documented in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)** for the mock community used in this experiment.
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber.png?raw=true)
+![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber2.png?raw=true)
+
+**Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers, and hence absent from the data.
+
 *[[back-to-top](#top)]*  
 
 ### Sequencing DATA
@@ -99,15 +108,6 @@ We describe here a new nextflow pipeline **[pb-16S-nf](https://github.com/Pacifi
 **Note:** This Nextflow pipeline is designed to process PacBio HiFi full-length 16S data into high quality amplicon sequence variants (ASVs) using **[QIIME2](https://qiime2.org/)** and **[DADA2](https://benjjneb.github.io/dada2/)**. It provides a set of visualization through the QIIME 2 framework for interactive plotting. The pipeline generates a HTML report for the important statistics and top taxonomies>> (**[taken from the github page](https://github.com/PacificBiosciences/pb-16S-nf)**).
 
 Several published tools were used with PacBio 16S long read amplicons. These tools often use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a1">[1](#silvadb)</sup> is currently chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
-
-**Note:** An **OTU** (*operating taxonomic unit*) is often associated with s single organism, this is not necessarily true for an **ASV** (*amplicon specific variant*) which can correspond to a single 16S copy of a given organism, provided most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*). For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance (*[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*).
-
-**Note:** The copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts appear deferentially affected depending on the bacterial host. This is well documented in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)** for the mock community used in this experiment.
-
-![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber.png?raw=true)
-![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber2.png?raw=true)
-
-**Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers, and hence absent from the data.
 
 *[[back-to-top](#top)]*  
 

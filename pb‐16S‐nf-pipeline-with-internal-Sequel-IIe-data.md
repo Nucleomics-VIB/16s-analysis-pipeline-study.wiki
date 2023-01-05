@@ -245,6 +245,7 @@ Launching `main.nf` [fabulous_brahmagupta] DSL2 - revision: 6990708c9f
 An example command is provided next with some custome arguments including an arbitrary rarefaction limit.
 
 ```
+# full path to where your pulled the github repo
 tooldir="/opt/biotools/pb-16S-nf"
 cd ${tooldir}
 
@@ -258,8 +259,12 @@ outfolder="${infolder}/nextflow_results"
 cd ${infolder}
 sample_file=${infolder}/run_samples.tsv
 metadata_file=${infolder}/run_metadata.tsv
-outfolder=${outfolder}
+
+# when necessary, define the rarefaction value based on the smallest sample
 rarefaction=10000
+
+# opt: add rarefaction value to the result folder name
+outfolder=${outfolder}_${rarefaction}
 
 # pipeline default (run with -help to discover more default valmues)
 #  --min_asv_totalfreq    Total frequency of any ASV must be above this threshold
@@ -270,9 +275,6 @@ rarefaction=10000
 
 minasvfreq=5
 minasv=1 
-
-# opt: add rarefaction value to result folder name
-outfolder=${outfolder}_${rarefaction}
 
 nextflow run main.nf \
   --input ${sample_file} \

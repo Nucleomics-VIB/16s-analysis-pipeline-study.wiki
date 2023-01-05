@@ -111,13 +111,23 @@ The general workflow is shown in the next figure
 
 #### Nextflow install and setup
 
-The nextflow pipeline is available from github and should be cloned locally on the analysis server. After download of the github repo, the first nextflow run gets 3 Docker images and downloads the classification databases.
+The nextflow pipeline is available from [github](https://github.com/PacificBiosciences/pb-16S-nf) and should be cloned locally on the analysis server. 
 
-During the first run, the docker components (N=3) will be downloaded and installed in the default Docker cache on the server 
+```
+git clone https://github.com/PacificBiosciences/pb-16S-nf.git
+cd pb-16S-nf
+
+# run With docker
+nextflow run main.nf --download_db -profile docker
+```
+
+During the first run (adding resources to the local server), the docker components (N=3) will be downloaded and installed in the default Docker cache on the server 
 
 * kpinpb/pb-16s-nf-tools
 * kpinpb/pb-16s-nf-qiime
 * kpinpb/pb-16s-vis
+
+In addition, the classification databases are also copied from the web and stored locally.
 
 *[[back-to-top](#top)]*  
 

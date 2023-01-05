@@ -255,7 +255,7 @@ cd ${tooldir}
 cpu=32
 
 # edit the next variable to the the full path to your working folder
-infolder=<full path to your working folder>
+infolder=<full_path_to_your_working_folder>
 
 # give a name for the pipeline result folder
 outfolder="${infolder}/nextflow_results"

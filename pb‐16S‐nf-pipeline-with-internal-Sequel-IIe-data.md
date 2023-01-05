@@ -479,6 +479,10 @@ In this particular mini-project (synthetic community), multiple ASV of the same 
 
 The height expected species were found back, although with slightly different names as compared to the Zymo documents. Some with a unique ASV (Pseudomonas.aeruginosa and Enterococcus.faecalis) while others were represented by multiple ASVs (eg. Escherichia.Coli and Bacilus.subtilis [intestinalis] both with 6 ASV detected).
 
+Local alignmenent of the three Listeria ASV sequences show only a single nucleotide difference between any two of them, highlighting the sensitivity and precision of the Pacbio 16S sequencing approach.
+
+![](https://github.com/splaisan/analyses/blob/main/pictures/Listeria_ASVs.png?raw=true)
+
 The pipeline produces a variety of outputs that can be fed to other Qiime2 methods or imported into R for advanced analysis.
 
 For more advanced follow-up analyzes, the user can use the many tools present in the **[Qiime2 package](https://qiime2.org/)** and get support from the **[Qiime2 Forum](https://forum.qiime2.org/)** as well as import the objects in R and create custom plots or downstream analyses there using the **[qiime2R R package](https://github.com/jbisanz/qiime2R)** (see **[tutorial on the qiime2 pages](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121)**). Deeper analysis of the data can also be done using **Phyloseq** and other R packages.

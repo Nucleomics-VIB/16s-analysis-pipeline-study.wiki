@@ -447,7 +447,7 @@ When compared to the theoretical distribution shown next, experimental results a
 
 *[[back-to-top](#top)]*  
 
-Additional plots can be produced from the **Krona** classification results saved in **krona_html** and shown next for sample bc1008-bc1075
+Additional plots can be produced from the **Krona** classification results saved in **krona_html** as shown next for sample _bc1008-bc1075_
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_krona_4112_bc1008-bc1075.png?raw=true)
 

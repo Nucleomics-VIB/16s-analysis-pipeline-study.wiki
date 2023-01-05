@@ -62,12 +62,12 @@ Two text files were produced to describe and annotate the data and are reproduce
 
 | sample-id           | absolute-file-path                                                    |
 |---------------------|-----------------------------------------------------------------------|
-| 4170_bc1005--bc1096 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4170_bc1005--bc1096.fastq.gz |
-| 4285_bc1022--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4285_bc1022--bc1107.fastq.gz |
-| 4296_bc1022--bc1060 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4296_bc1022--bc1060.fastq.gz |
-| 4112_bc1008--bc1075 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4112_bc1008--bc1075.fastq.gz |
-| 4128_bc1005--bc1107 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4128_bc1005--bc1107.fastq.gz |
-| 4356_bc1005--bc1112 | /data/analyses/Zymo-SequelIIe-Hifi/reads/4356_bc1005--bc1112.fastq.gz |
+| 4170_bc1005--bc1096 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4170_bc1005--bc1096.fastq.gz |
+| 4285_bc1022--bc1107 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4285_bc1022--bc1107.fastq.gz |
+| 4296_bc1022--bc1060 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4296_bc1022--bc1060.fastq.gz |
+| 4112_bc1008--bc1075 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4112_bc1008--bc1075.fastq.gz |
+| 4128_bc1005--bc1107 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4128_bc1005--bc1107.fastq.gz |
+| 4356_bc1005--bc1112 | /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads/4356_bc1005--bc1112.fastq.gz |
 
 **Note:** The full path to each FastQ file in **run_samples.tsv** should be adapted to your own local copy for the code to work. 
 

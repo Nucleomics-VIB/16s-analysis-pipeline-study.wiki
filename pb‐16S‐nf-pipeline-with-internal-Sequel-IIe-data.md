@@ -451,9 +451,9 @@ Additional plots can be produced from the **Krona** classification results saved
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_krona_4112_bc1008-bc1075.png?raw=true)
 
-**Note:** Various tables (.qzv) can be converted to pretty tables in the viewer as well.
-
 *[[back-to-top](#top)]*  
+
+**Note:** Various tables (.qzv) can be converted to pretty tables in the viewer as well.
 
 As example, the content of **phylogeny_diversity/dada2_stats.qzv** (this table is also present in the html report)
 

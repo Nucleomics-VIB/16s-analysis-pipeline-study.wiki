@@ -2,21 +2,21 @@
 
 ### Table of Contents
 
-**[Aim](#aim)**
+* **[Aim](#aim)**
 
-**[Mock community](#mock-community)**
+* **[Mock community](#mock-community)**
 
-**[Sequencing DATA](#sequencing-data)**
+* **[Sequencing DATA](#sequencing-data)**
 
-**[Method](#method)**
+* **[Method](#method)**
 
-**[Results](#results)**
+* **[Results](#results)**
 
-**[Discussion](#discussion)**
+* **[Discussion](#discussion)**
 
-**[Conclusion](#conclusion)**
+* **[Conclusion](#conclusion)**
 
-**[References](#references)**
+* **[References](#references)**
 
 <hr>
 

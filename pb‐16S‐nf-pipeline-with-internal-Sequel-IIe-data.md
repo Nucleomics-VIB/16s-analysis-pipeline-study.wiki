@@ -237,10 +237,23 @@ metadata_file=${infolder}/run_metadata.tsv
 outfolder=<result-folder-name>
 rarefaction=10000
 
+# pipeline default
+#  --min_asv_totalfreq    Total frequency of any ASV must be above this threshold
+#                         across all samples to be retained. Set this to 0 to disable filtering
+#                         (default 5)
+#  --min_asv_sample    ASV must exist in at least min_asv_sample to be retained. 
+#                      Set this to 0 to disable. (default 1)
+
+minasvfreq=5
+minasv=1 
+
+
 nextflow run main.nf \
   --input ${sample_file} \
   --metadata ${metadata_file} \
   --outdir ${outfolder}_10k \
+  --min_asv_totalfreq ${minasvfreq} \
+  --min_asv_sample ${minasv} \
   --dada2_cpu ${cpu} \
   --vsearch_cpu ${cpu} \
   --cutadapt_cpu ${cpu} \

@@ -66,7 +66,7 @@ You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L
 ```
 
 # copy the data locally to repeat this study
-cd <workdir>
+cd <path-to-your-working-folder>
 mkdir -p pb-16S-nf_data && cd pb-16S-nf_data
 rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads .
 rsync -avr /mnt/nuc-data/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/run*.tsv .
@@ -251,10 +251,14 @@ cd ${tooldir}
 # use >= 32 cpu for good performance
 cpu=32
 
-infolder=<path-to-your-working-folder>
+# edit to match your own if different
+infolder=<full path to your working folder>
+outfolder="${infolder}/nextflow_results"
+
+cd ${infolder}
 sample_file=${infolder}/run_samples.tsv
 metadata_file=${infolder}/run_metadata.tsv
-outfolder=<result-folder-name>
+outfolder=${outfolder}
 rarefaction=10000
 
 # pipeline default (run with -help to discover more default valmues)
@@ -267,10 +271,13 @@ rarefaction=10000
 minasvfreq=5
 minasv=1 
 
+# opt: add rarefaction value to result folder name
+outfolder=${outfolder}_${rarefaction}
+
 nextflow run main.nf \
   --input ${sample_file} \
   --metadata ${metadata_file} \
-  --outdir ${outfolder}_10k \
+  --outdir ${outfolder} \
   --min_asv_totalfreq ${minasvfreq} \
   --min_asv_sample ${minasv} \
   --dada2_cpu ${cpu} \

@@ -9,9 +9,7 @@
 * **[Mock community](#mock-community)**
 * **[Sequencing DATA](#sequencing-data)**
 
-**[Selected tools](#selected-tools)**
-
-* **[pb-16S-nf](#pb-16s-nf)**
+**[Selected Pipeline tool](#selected-pipeline-tools)**
 
 **[Results](#results)**
 

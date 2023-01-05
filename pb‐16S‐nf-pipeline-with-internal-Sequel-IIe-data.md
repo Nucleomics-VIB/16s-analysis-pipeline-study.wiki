@@ -147,8 +147,8 @@ The reference databases used in this pipeline for the **Naive Bayes classifier**
 
 For **VSEARCH**, the dabase used is **GTDB_ssu_all_r207**
 
-An example command is provided next with some custome arguments including an arbitrary rarefaction limit.
-
+<details><summary>show command arguments</summary>
+<p>
 
 ```
 nextflow run main.nf --help
@@ -220,8 +220,10 @@ Launching `main.nf` [fabulous_brahmagupta] DSL2 - revision: 6990708c9f
   --version    Output version
 ```
 
-<details><summary>show command arguments</summary>
-<p>
+</p>
+</details>
+
+An example command is provided next with some custome arguments including an arbitrary rarefaction limit.
 
 ```
 tooldir="/opt/biotools/pb-16S-nf"

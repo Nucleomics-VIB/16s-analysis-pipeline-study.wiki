@@ -461,7 +461,7 @@ As example, the content of **phylogeny_diversity/dada2_stats.qzv** (this table i
 
 *[[back-to-top](#top)]*  
 
-A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\url{https://github.com/arklumpus/TreeViewer}} or **iTol** \footnote{\url{https://itol.embl.de/}} and the file *phylotree_mafft_rooted.nwk* (note that, in the current version of the pipeline, the the tree shows the ASV labels rather than the stain names). The picture below has been edited to show the classification on the tips using a *[custom script](https://github.com/splaisan/analyses/blob/main/uploads/pb-16S-nf_10k_results/RenameTreeTip.R)*.
+A phylogeny tree can be converted to a picture using **TreeViewer**  \footnote{\url{https://github.com/arklumpus/TreeViewer}} or **iTol** \footnote{\url{https://itol.embl.de/}} and the file *phylotree_mafft_rooted.nwk* (note that, in the current version of the pipeline, the the tree shows the ASV labels rather than the stain names). The picture below has been edited to show the classification on the tips using a *[custom script](https://github.com/Nucleomics-VIB/pb-16S-nf_tutorial/blob/main/RenameTreeTip.R)*.
 
 **REM:** iTol outputs are shown next
 

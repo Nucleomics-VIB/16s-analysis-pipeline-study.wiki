@@ -97,7 +97,7 @@ When new projects are sequenced that include that positive control sample, the c
 
 *[[back-to-top](#top)]*  
 
-## Selected tools
+## Selected Pipeline tool
 
 Several published tools were used with PacBio 16S long read amplicons. These tools often use DADA2 for the processing of the amplicon data and SILVA as database for the classification of the obtained OTU (Operational taxonomic unit) or ASV (*amplicon sequence variant*) entities. The latest version of SILVA (v138.1) <sup name="a1">[1](#silvadb)</sup> is currently chosen for classification as it represents the mosty up-to-date normalized set of bacterial references.
 
@@ -111,8 +111,6 @@ Several published tools were used with PacBio 16S long read amplicons. These too
 **Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers, and hence absent from the data.
 
 *[[back-to-top](#top)]*  
-
-### pb-16S-nf
 
 We describe here a new nextflow pipeline **[pb-16S-nf](https://github.com/PacificBiosciences/pb-16S-nf) developed by **Khi Pin, Chua** (\@proteinosome) as part of the Pacbio open code hosted on github and which can be used to analyze data obtained with the **[Pacbio 16S method](https://www.pacb.com/wp-content/uploads/Procedure-checklist-Amplification-of-bacterial-full-length-16S-rRNA-gene-with-barcoded-primers.pdf). Khi Pin is actively developing this package further and was very helpful in developing this code and correcting a few issues.
 

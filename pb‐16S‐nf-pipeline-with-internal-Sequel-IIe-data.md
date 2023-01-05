@@ -62,7 +62,6 @@ Two text files were produced to describe and annotate the data and are reproduce
 You can find *Nucleomics Core* Zymo community (D6305) sequencing data on the **L:** drive under: **/ResearchDev/_NC_Long-Read_DATA/PacBio/pb-16S-nf_data/reads**. 
 
 ```
-
 # copy the data locally to repeat this study
 cd <path-to-your-working-folder>
 mkdir -p pb-16S-nf_data && cd pb-16S-nf_data

@@ -40,18 +40,18 @@ In order to validate the workflow, we collected barcoded positive control sample
 
 **Note: OTU vs ASV** 
 
-* the term **OTU** (*operating taxonomic unit*) is often associated with s single organism in metagenomic studies.
+* the term **OTU** (*operating taxonomic unit*) is often associated with a single organism in former metagenomic studies (based on short read data).
 
-* the term **ASV** (*amplicon specific variant*) was introduced more recently and defines a unique sequence found in one or more samples
+* the term **ASV** (*amplicon specific variant*) was introduced more recently with full length high quality long-read sequencing, and defines a unique 16S sequence found in one or more samples.
 
-A given **ASV** can correspond to a single 16S copy present in a given cell but since most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*), several ASV's can infact originate from the same unicellular organism. For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance (*[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*).
+A given **ASV** often correspond to a single 16S copy present in a given cell but since most bacteria (and likely other organisms too) have multiple distinct copies of the rRNA genes, each harboring sequence variations (hence the name *ASV*), several ASV's can in fact originate from the same unicellular organism. For this reason, summing up the ASV copies will not give the count of individual organism but instead produce counts larger than the true cellular abundance (*[further discussed here](https://www.zymoresearch.com/blogs/blog/microbiome-informatics-otu-vs-asv)*).
 
 **Note:** Adding to the complexity of 16S analysis, the copy number of rDNA genes in bacteria can vary a lot and contribute to 16S counts deferentially affected depending on the bacterial host. This is well documented in the **[Zymo protocol document ](https://files.zymoresearch.com/protocols/_d6305_d6306_zymobiomics_microbial_community_dna_standard.pdf)** for the mock community used in this experiment.
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber.png?raw=true)
 ![](https://github.com/splaisan/analyses/blob/main/pictures/Zymo_copynumber2.png?raw=true)
 
-**Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers, and hence absent from the data.
+**Note:** the two yeast samples present in the Zymo DNA are not amplified by the 16S-specific primers (they do no have a 16S rDNA gene but a 18S instead), and hence not expected in the results data.
 
 *[[back-to-top](#top)]*  
 

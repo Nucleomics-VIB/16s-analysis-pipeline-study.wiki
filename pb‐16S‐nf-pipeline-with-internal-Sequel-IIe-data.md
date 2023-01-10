@@ -433,11 +433,11 @@ The viewer can also produce pictures for other results present in the results fo
 
 *[[back-to-top](#top)]*  
 
-* Taxonomy plot made from the Naive Bayes results **phylogeny_diversity/taxonomy_barplot_nb.qzv**
+* Taxonomy plot made from the Naive Bayes results **taxonomy_barplot_nb.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_nb_6smpl.png?raw=true)
 
-* Taxonomy plot made from the Vsearch results **phylogeny_diversity/taxonomy_barplot_vsearch.qzv**
+* Taxonomy plot made from the Vsearch results **taxonomy_barplot_vsearch.qzv**
 
 ![](https://github.com/splaisan/analyses/blob/main/pictures/pb-16S-nf_taxonomy_barplot_vsearch_6smpl.png?raw=true)
 
